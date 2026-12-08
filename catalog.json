@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-26T20:09:21Z",
+  "generated_at": "2026-12-08T13:13:53Z",
   "plugins": [
     {
       "name": "browser",
@@ -227,6 +227,19 @@
       "homepage": "https://github.com/benjaminLedel/covey-plugin-pack",
       "license": "AGPL-3.0-only",
       "versions": [
+        {
+          "version": "1.2.1",
+          "url": "https://github.com/benjaminLedel/covey-plugin-pack/releases/download/v0.41.0/vulndb.wasm",
+          "sha256": "e6acd7c1c12f6084f2ddaa4f6ecefade955e06959ae3e150d72d90f00c763140",
+          "covey_min_version": "0.16.0",
+          "notes": "Resolves the fix across every affected entry of an advisory: GitHub's advisories list one entry per release line, and a version on a later line no longer gets the first line's range, with no fixed version or the wrong one as its only candidate.",
+          "build": {
+            "repo": "https://github.com/benjaminLedel/covey-plugin-pack",
+            "ref": "704d138c913c28a3011575ba750f03c6f21d9b4e",
+            "go": "1.26.6",
+            "dir": "wasm/vulndb"
+          }
+        },
         {
           "version": "1.2.0",
           "url": "https://github.com/benjaminLedel/covey-plugin-pack/releases/download/v0.39.0/vulndb.wasm",
